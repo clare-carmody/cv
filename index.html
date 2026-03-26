@@ -228,14 +228,30 @@
     gap: 0.75rem;
     opacity: 0;
     animation: fadeUp 0.7s ease 1s forwards;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s;
   }
+
+  .hero-scroll:hover { color: var(--pink); }
 
   .hero-scroll::after {
     content: '';
     display: block;
     width: 40px;
     height: 1px;
-    background: var(--grey);
+    background: currentColor;
+  }
+
+  .hero-scroll::before {
+    content: '↓';
+    font-size: 0.9rem;
+    animation: bounce 1.8s ease infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(4px); }
   }
 
   /* ── SECTIONS ── */
@@ -606,11 +622,11 @@
     Fluent in English and French.
   </p>
   <div class="hero-links">
-    <a href="#contact" class="btn btn-primary">Hire me</a>
+    <a href="https://t.me/clarecarmody" target="_blank" rel="noopener" class="btn btn-primary">Telegram</a>
     <a href="https://www.linkedin.com/in/clarecarmody/" target="_blank" rel="noopener" class="btn btn-linkedin">LinkedIn</a>
     <a href="mailto:clareelizabethcarmody@gmail.com" class="btn btn-outline">Email me</a>
   </div>
-  <span class="hero-scroll">Scroll to explore</span>
+  <a href="#experience" class="hero-scroll">Scroll to explore</a>
 </section>
 
 <!-- EXPERIENCE -->
@@ -652,7 +668,8 @@
       <p class="job-dates">June 2023 – Present</p>
       <ul class="job-bullets">
         <li>Full-service sex worker, France and Australia</li>
-        <li>Community liaison and advisor, Choice.ch; advisor to Chyrpe.com (1M+ downloads)</li>
+        <li>Community liaison and advisor, <a href="https://www.choice.ch" target="_blank" rel="noopener" style="color:var(--pink);text-decoration:underline;text-underline-offset:2px;">Choice.ch</a></li>
+        <li>Advisor to <a href="https://www.chyrpe.com/" target="_blank" rel="noopener" style="color:var(--pink);text-decoration:underline;text-underline-offset:2px;">Chyrpe.com</a> — the dating app for Femdom and FLR (1M+ downloads)</li>
       </ul>
     </div>
 
@@ -754,11 +771,10 @@
   <h2 class="section-title">Let's work together</h2>
   <p class="contact-intro">
     I'm currently open to senior product and design leadership roles, particularly in sex tech,
-    adult platforms, and purpose-driven organisations. Based between Paris and Melbourne,
-    willing to relocate to Australia or New Zealand.
+    adult platforms, and purpose-driven organisations.
   </p>
   <div class="contact-buttons">
-    <a href="mailto:clareelizabethcarmody@gmail.com?subject=Hire Clare Carmody" class="btn btn-hire">Send me a message</a>
+    <a href="https://t.me/clarecarmody" target="_blank" rel="noopener" class="btn btn-hire">Message me on Telegram</a>
     <a href="https://www.linkedin.com/in/clarecarmody/" target="_blank" rel="noopener" class="btn btn-ghost">View LinkedIn</a>
   </div>
   <div class="contact-details">
